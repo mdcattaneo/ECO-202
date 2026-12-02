@@ -30,7 +30,7 @@ The instructor's reference setup uses VS Code, Markdown, Codex, and R, but stude
 
 - [`precepts/`](precepts/) will contain weekly notes prepared by the teaching assistants. These notes support the class sequence and its ungraded practice; they do not replace the class guides as the common learning spine.
 - [`exams/`](exams/) provides two ungraded practice exams per module, with separate worked solutions inside each exam folder's `practice/solutions/` folder. PDFs include adjacent LaTeX sources and [local build instructions](exams/README.md#latex-sources-and-compilation) for optional source study. Use the papers for a timed unaided attempt before solution study. Real exams and their solutions are released only after administration and explicit instructor approval; practice exams do not disclose future real papers.
-- [`project/`](project/) contains the [final empirical project instructions](project/final-project.md), including the approved experiment menu, analysis guidance, rubric, and submission requirements. Submit project work through Gradescope, accessed through Canvas.
+- [`project/`](project/) contains the [final empirical project instructions](project/final-project.md), including the approved experiment menu, report checklist, rubric, and submission requirements. Follow the final-project submission instructions on the course Canvas site.
 
 ## Fall 2026 sequence
 

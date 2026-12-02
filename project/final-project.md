@@ -1,13 +1,14 @@
 # ECO 202 — Final empirical project
 
-**Last updated:** September 24, 2026  
+**Last updated:** December 2, 2026
+
 **Course:** Statistics and Data Analysis for Economics, Fall 2026
 
 ## Table of contents
 
 - [1. General information](#1-general-information)
 - [2. Project requirements](#2-project-requirements)
-    - [What you should accomplish](#what-you-should-accomplish)
+    - [Report checklist](#report-checklist)
     - [How to approach the work](#how-to-approach-the-work)
     - [What to submit](#what-to-submit)
         - [A. Report — PDF, at most five pages plus references](#a-report--pdf-at-most-five-pages-plus-references)
@@ -34,48 +35,47 @@ The project is due **Sunday, December 20, 2026, at 7:00 p.m. Eastern Time. No ro
 | --- | --- |
 | Assessment | Individual empirical project in lieu of a final examination |
 | Course weight | 20% |
-| Work begins | Wednesday, December 16, 2026, at 12:00 a.m. Eastern Time |
 | Submissions | Student-written report PDF of at most five pages plus references; complete AI-interaction-log PDF if AI is used, or a signed no-AI-use declaration in the report; reproducibility ZIP containing code and a short README |
-| Submission channel | Gradescope, accessed through the course’s Canvas site. |
+| Where to submit | Follow the final-project submission instructions on the course Canvas site. |
 
-**Advance access to these instructions does not open the working period.** Before December 16, you may read the instructions, ask administrative questions, review course methods, and check that your software works with ordinary class examples. Begin choosing and studying your project experiment, preparing project-specific code, analyzing its data, drafting the report, and using AI for this project only when the working period opens. There is no required project proposal, analysis, or other project submission before then.
-
-Dean’s Date is **Tuesday, December 15**, and the project working period begins **Wednesday, December 16**, the first day of the final-assessment period. [Registrar dates](https://registrar.princeton.edu/faculty-and-department-resources/assessments-and-grading/assessments-and-grading-dates).
+You may begin early if you wish. **No project work or submission is expected before Wednesday, December 16**, the day after Dean’s Date. You can wait until December 16 to choose your experiment and complete the entire project between then and the deadline. [Registrar dates](https://registrar.princeton.edu/faculty-and-department-resources/assessments-and-grading/assessments-and-grading-dates).
 
 ## 2. Project requirements
 
-As described in the syllabus, the project asks you to formulate an empirical question, analyze data using appropriate course methods, and communicate your findings and their limitations clearly. It brings together the course’s work on data, research design, description, estimation, uncertainty, and interpretation in one individual empirical analysis.
+### Report checklist
 
-### What you should accomplish
+**What you choose.** Choose one [experiment](#approved-experiment-menu), your software, an informative figure, and a way to check one central result. The menu specifies the file, sample, and treatment comparison for each experiment. It also specifies the outcome, with one choice in the charitable-giving experiment: you may study the probability of donating or dollars donated per recipient. Choose your outcome before estimating the effect.
 
-Your project should demonstrate that you can:
+Use the following four sections to plan your five-page report. You may choose your own headings. Each report should cover all four.
 
-- **Formulate a clear question.** Identify the quantity you want to learn about, the relevant population or participants, and why the question matters.
-- **Understand the evidence.** Establish where the data come from, how they were collected, what the observations and variables represent, and what the research design allows you to learn.
-- **Select and apply appropriate methods.** Explain why your statistical procedure addresses the question, state its assumptions, and report estimates together with their uncertainty.
-- **Exercise statistical judgment.** Check important calculations, distinguish association from causation, interpret the magnitude of a result, and explain limitations without overstating the evidence.
-- **Communicate and reproduce the analysis.** Present a coherent account in your own words and provide enough documentation and code for another person to reproduce your results.
+1. **Question and design.** State the economic question in your own words and explain why it matters. Describe the participants, what was randomly assigned, what each group received, and the outcome and its units. Define the causal effect you want to estimate.
+2. **Data and description.** Identify the data source, sample restrictions, coding, and any missing values that affect your analysis. Include a compact table of group sizes and outcome summaries. Describe relevant baseline characteristics by treatment group and include one informative figure. A figure comparing a baseline characteristic across groups can serve both purposes.
+3. **Estimate and uncertainty.** Report the treatment-minus-control difference, its standard error, a 95% confidence interval, the test statistic, and the two-sided p-value using the [common procedure](#common-estimation-and-uncertainty-procedure). Check the group sizes and, for binary outcomes, the success and failure counts. Explain the assumptions and interpret the magnitude and uncertainty in context.
+4. **Verification, interpretation, and limitations.** Briefly explain how you independently checked one result and what you found. Discuss what supports a causal interpretation, one limitation relevant to your study, and how far the findings generalize. Close with your answer to the economic question.
 
 ### How to approach the work
 
-TA support before the working period will focus on the instructions, course methods, and general examples; it does not authorize beginning your own project early. During the working period, begin with a short analysis plan linking your question, data, and method. Inspect and describe the data before carrying out the main analysis. Keep a record of data-processing choices and assistance as you work, run and verify your calculations, and then write the report around the evidence you have established. The [submission requirements](#what-to-submit) below explain what to turn in, and [the assignment](#3-the-assignment) specifies the required empirical analysis.
+The reading-period help session will cover the instructions and course methods using general class examples. When you begin your project, make a short analysis plan for your own use. Inspect and describe the data before carrying out the main analysis. Keep a record of data-processing choices and assistance as you work, run and verify your calculations, and then write the report around the evidence you have established. The [assignment](#3-the-assignment) gives instructions for each step.
 
 You may use R, Python, Stata, or another suitable statistical environment. **AI use is entirely optional.** You may complete every part of the project without AI, using the course materials, software documentation, and instructor or TA support. No AI account, paid AI service, or course agent is required. If you choose to use AI, follow the [authorship and assistance rules](#ai-assistance-authorship-and-collaboration). In either case, you remain responsible for every choice, computation, citation, and interpretation, and must execute and audit the analysis yourself and write the report yourself. Evaluation focuses on statistical reasoning and the quality of the empirical work, rather than your software choice or how much programming syntax you can write without assistance.
 
 ### What to submit
 
-Submit the materials below through Gradescope, accessed through the course’s Canvas site. All required files must be submitted together by **Sunday, December 20, 2026, at 7:00 p.m. Eastern Time**. Upload `report.pdf`, `ai-log.pdf` if you used AI, and `reproducibility.zip`. Keep the PDFs as separate files rather than placing them inside the ZIP. If you used no AI, submit the report and ZIP, with your signed no-use declaration in the report. Allow enough time to complete every required upload and verify that Gradescope has recorded the latest version of each file.
+Follow the final-project submission instructions on the course Canvas site. All required files are due **Sunday, December 20, 2026, at 7:00 p.m. Eastern Time**. Replace `Lastname_Firstname` with your own last and first names.
+
+| File | Who submits it | Contents |
+| --- | --- | --- |
+| `Lastname_Firstname_report.pdf` | Everyone | Your report, including the signed pledge. If you used no AI, also include your signed no-use declaration here. |
+| `Lastname_Firstname_reproducibility.zip` | Everyone | Your analysis code and a short README with the data source and instructions for reproducing the report. |
+| `Lastname_Firstname_ai-log.pdf` | Students who used AI | Your complete project interaction log and a short cover note. |
+
+Upload the PDFs separately from the ZIP. Before the deadline, verify that your submission includes the latest version of each required file.
 
 #### A. Report — PDF, at most five pages plus references
 
 Develop and draft the report yourself; AI may help polish your own prose under the [authorship rules](#ai-assistance-authorship-and-collaboration). The five-page limit includes the title, text, tables, figures, captions, footnotes, and any substantive appendix. Only references may appear on additional report pages. Put your name and a concise title at the top; a separate title page is unnecessary. Use 11-point body text, one-inch margins, and legible tables and figures.
 
-A useful structure is:
-
-1. **Question and design:** the question, participants, treatment comparison, outcome, and causal target.
-2. **Data and methods:** provenance, construction of the analysis sample, descriptive evidence, estimator, and uncertainty method.
-3. **Results:** the estimate, uncertainty, figure, and interpretation in economic and statistical terms.
-4. **Verification and limitations:** your independent check, threats to interpretation, and a restrained conclusion.
+Use the [report checklist](#report-checklist) to organize your analysis and write it in your own words.
 
 Cite the original study, dataset and version, and any methods, code, or other material you used. Include a brief acknowledgment of permitted human assistance and a disclosure of AI use; detailed interactions belong in the separate log. AI output is not a scholarly source. At the end of the report, include and sign the statement required for undergraduate written work:
 
@@ -117,14 +117,14 @@ Your work will be evaluated on the clarity of the question, understanding of the
 
 The rubric below applies to the project grade, which counts for 20% of the course grade. The same criteria apply whether or not you use AI; choosing not to use it will not reduce your grade.
 
-| Criterion | Weight | What the report and supporting files should demonstrate |
-| --- | ---: | --- |
-| Question and experimental design | 20% | A focused question, correctly defined treatment comparison and outcome, understanding of assignment, and a clear causal target and population scope. |
-| Data handling and description | 15% | Correct file and sample, transparent coding and missing-data decisions, informative summaries and a figure, and appropriate baseline comparisons. |
-| Estimation and uncertainty | 25% | Correct treatment-minus-control estimate, standard error, 95% confidence interval, and two-sided test, with assumptions and units explained. |
-| Interpretation and limitations | 20% | Accurate substantive interpretation, practical versus statistical significance, credible causal reasoning, and study-specific measurement and generalizability limitations. |
-| Verification and reproducibility | 10% | A documented independent numerical check and a code/README package that reproduces the reported results from the specified inputs. |
-| Writing and process documentation | 10% | Clear writing in your own voice, compliance with the report format, proper citations and assistance disclosure, and the complete AI log or signed no-use declaration. |
+| Criterion | Weight | Where to show it | What the report and supporting files should demonstrate |
+| --- | ---: | --- | --- |
+| Question and experimental design | 20% | Report part 1 | A focused question, correctly defined treatment comparison and outcome, understanding of assignment, and a clear causal target and population scope. |
+| Data handling and description | 15% | Report part 2 | Correct file and sample, transparent coding and missing-data decisions, informative summaries and a figure, and appropriate baseline comparisons. |
+| Estimation and uncertainty | 25% | Report part 3 | Correct treatment-minus-control estimate, standard error, 95% confidence interval, and two-sided test, with assumptions and units explained. |
+| Interpretation and limitations | 20% | Report parts 3 and 4 | Accurate substantive interpretation, practical versus statistical significance, credible causal reasoning, and study-specific measurement and generalizability limitations. |
+| Verification and reproducibility | 10% | Report part 4 and ZIP | A documented independent numerical check and a code/README package that reproduces the reported results from the specified inputs. |
+| Writing and process documentation | 10% | Report throughout and AI log if applicable | Clear writing in your own voice, compliance with the report format, proper citations and assistance disclosure, and the complete AI log or signed no-use declaration. |
 
 ## 3. The assignment
 

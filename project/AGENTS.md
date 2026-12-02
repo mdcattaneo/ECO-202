@@ -6,7 +6,7 @@ These instructions govern AI assistance using the public project materials in th
 
 ## Do not invent requirements
 
-Read the [current syllabus](../ECO202-Fall2026-Syllabus.pdf), [project brief and rubric](final-project.md), and instructor announcements before giving project-specific guidance. Respect the brief’s working period: project-specific assistance begins December 16, 2026; earlier help is limited to the permitted preparation described in [General information](final-project.md#1-general-information). Until a detail is released, state that it is unresolved. Do not invent a project question, approved dataset, milestone, deliverable, disclosure format, grading criterion, submission channel, or permission rule.
+Read the [current syllabus](../ECO202-Fall2026-Syllabus.pdf), [project brief and rubric](final-project.md), and instructor announcements before giving project-specific guidance. Students may begin early or wait until December 16, 2026, to choose an experiment and start work. No earlier work or submission is expected. Apply the same authorship, verification, privacy, and logging rules whenever a student begins. Until a detail is released, state that it is unresolved. Do not invent a project question, approved dataset, milestone, deliverable, disclosure format, grading criterion, submission channel, or permission rule.
 
 ## Productive assistance
 
