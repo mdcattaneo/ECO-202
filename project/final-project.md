@@ -1,6 +1,6 @@
 # ECO 202 — Final empirical project
 
-**Last updated:** December 2, 2026
+**Last updated:** December 3, 2026
 
 **Course:** Statistics and Data Analysis for Economics, Fall 2026
 
@@ -15,6 +15,7 @@
         - [B. AI-interaction log or no-AI-use declaration](#b-ai-interaction-log-or-no-ai-use-declaration)
         - [C. Reproducibility package — ZIP](#c-reproducibility-package--zip)
     - [AI assistance, authorship, and collaboration](#ai-assistance-authorship-and-collaboration)
+        - [Examples of AI use](#examples-of-ai-use)
     - [How the work will be evaluated](#how-the-work-will-be-evaluated)
 - [3. The assignment](#3-the-assignment)
     - [Approved experiment menu](#approved-experiment-menu)
@@ -110,6 +111,16 @@ AI may help explain course concepts, suggest checks, generate or debug code, and
 Follow the course privacy rules: do not send another student’s work, personal information, credentials, restricted data, or restricted readings to an external AI service. For permitted assistance, you may share your own nonconfidential code and draft excerpts after removing identifying or sensitive information. Share only what is needed, and preserve those exchanges in your AI log. Cite actual sources after checking them yourself.
 
 You may discuss general course concepts and seek instructor or TA help, but each student must carry out and verify their own analysis and write their own report. Do not share project code, results, AI logs, or report drafts with other students, or jointly produce a submission. Acknowledge permitted help and borrowed public code. Use Princeton-authorized academic support; do not seek outside tutoring or third-party solutions to the assignment. Do not submit work prepared for another course without the required prior written permissions.
+
+#### Examples of AI use
+
+| Task | Appropriate use | Inappropriate use |
+| --- | --- | --- |
+| Coding and verification | “I want to check my estimate using group totals and counts. Can you help me write the code and explain each line?” Run the code yourself, inspect the totals and counts, and compare the result with your original estimate. | Asking a second AI tool “Do you agree with my estimate?” and reporting its agreement as your independent numerical check. |
+| Statistical interpretation | “Here is my interpretation of the confidence interval. Have I confused statistical significance with economic importance?” Use the feedback to reconsider your reasoning and express your conclusion in your own words. | “Here are my estimate and confidence interval. Write the economic interpretation and conclusion for my report.” |
+| Writing | “I wrote this paragraph. Can you suggest edits for clarity while preserving my meaning?” Review each suggestion against your analysis. | “Here are my bullet points and output. Turn them into the first draft of my results section.” |
+
+If you use AI, include the full exchange in your [interaction log](#b-ai-interaction-log-or-no-ai-use-declaration), including coding help, edits, and suggestions you reject.
 
 ### How the work will be evaluated
 
